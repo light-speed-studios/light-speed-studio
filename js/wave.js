@@ -10,7 +10,7 @@ import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js
 
 const TRACKS = [
   {"title": "Under the Sea", "source": "Kingdom of Atlantis / Aquaman OST", "category": "cinematic", "type": "featured", "description": "A remix of Kingdom of Atlantis from the Aquaman soundtrack.", "url": "https://light-speed-studios.b-cdn.net/Atlantis1.mp3"},
-  {"title": "Insomnia Sythwave", "source": "Insomnia / Faithless", "category": "cinematic", "type": "featured", "description": "Insomina Sythwave mix.", "url": "https://light-speed-studios.b-cdn.net/sleepless.mp3"},
+  {"title": "Sleepless Sythwave", "source": "Insomnia / Faithless", "category": "cinematic", "type": "featured", "description": "Insomina Sythwave mix.", "url": "https://light-speed-studios.b-cdn.net/sleepless.mp3"},
   {"title": "Luna", "source": "Original Track / Digital Salvation", "category": "ambient", "type": "original", "description": "An original instrumental composition.", "url": "https://light-speed-studios.b-cdn.net/Luna.mp3"},
   {"title": "Delimma", "source": "Sucre’s Dilemma / Maricruz / Prison Break OST", "category": "cinematic", "type": "featured", "description": "A remix combining Sucre’s Dilemma and Maricruz from Prison Break.", "url": "https://light-speed-studios.b-cdn.net/Maricruz.mp3"},
   {"title": "Waiting...", "source": "Miracle / Beachwood", "category": "ambient", "type": "featured", "description": "A remix of Miracle / Beachwood.", "url": "https://light-speed-studios.b-cdn.net/MIRACLE.mp3"},
