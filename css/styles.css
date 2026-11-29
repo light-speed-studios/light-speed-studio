@@ -6646,6 +6646,22 @@ body .lss-image-block.orbit-image-frame::before {
     scroll-snap-stop: always !important;
   }
 }
+/* VAULT: VISIBLE FLOATING SHADOWS */
+@media (min-width: 901px) {
+  .vault-page .vault-archive-card {
+    box-shadow:
+      0 10px 24px rgba(0, 0, 0, 0.65),
+      0 6px 22px rgba(160, 190, 210, 0.55) !important;
+  }
+  .vault-page .vault-rail-track .vault-archive-card:hover {
+    box-shadow:
+      0 12px 26px rgba(0, 0, 0, 0.65),
+      0 7px 24px rgba(160, 190, 210, 0.65) !important;
+  }
+}
+
+} /* Close earlier prefers-reduced-motion scope; make bottom navigation apply to all mobile users. */
+
 @view-transition {
   navigation: auto;
 }
@@ -6672,21 +6688,7 @@ body .lss-image-block.orbit-image-frame::before {
     animation-duration: 0.01ms;
   }
 }
-/* VAULT: VISIBLE FLOATING SHADOWS */
-@media (min-width: 901px) {
-  .vault-page .vault-archive-card {
-    box-shadow:
-      0 10px 24px rgba(0, 0, 0, 0.65),
-      0 6px 22px rgba(160, 190, 210, 0.55) !important;
-  }
-  .vault-page .vault-rail-track .vault-archive-card:hover {
-    box-shadow:
-      0 12px 26px rgba(0, 0, 0, 0.65),
-      0 7px 24px rgba(160, 190, 210, 0.65) !important;
-  }
-}
 
-} /* Close earlier prefers-reduced-motion scope; make bottom navigation apply to all mobile users. */
 
 /* =======================================================
    GLOBAL MOBILE BOTTOM NAVIGATION
@@ -6798,5 +6800,8 @@ body .lss-image-block.orbit-image-frame::before {
   }
 }
 .lss-edit-highlights-subtitle {
+  display: none !important;
+}
+.lss-edit-highlights-divider {
   display: none !important;
 }
