@@ -1974,3 +1974,29 @@ html {
   .wave-page .wave-play-button { width: 55px; height: 55px; flex: 0 0 55px; padding: 0; }
   .wave-page .wave-play-button svg { width: 20px; height: 20px; }
 }
+/* Center playback controls beneath waveform */
+.wave-controls {
+  position: relative;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+.wave-transport {
+  margin: 0 auto !important;
+}
+
+.wave-volume {
+  position: absolute !important;
+  right: 0;
+}
+
+/* Hide remaining hearts and like counters */
+.wave-controls-like,
+.wave-feature-like,
+.wave-track-like,
+.wave-like-button,
+.wave-like-count,
+.wave-like-notice {
+  display: none !important;
+}
