@@ -3718,6 +3718,18 @@
   }
 }
 </style>
+<style id="lss-single-lab-orbit-adjustments">
+/* One-project Lab and one-image Orbit: retain original artwork layout on both devices. */
+.lab-hero-section .lab-nav-arrow,
+.lab-hero-section .lab-indicators,
+.lab-hero-section .mobile-lab-arrow,
+.lab-hero-section .mobile-lab-indicators,
+.orbit-year-toggle { display: none !important; }
+@media (max-width: 900px) {
+  .orbit-heading-row { justify-content: flex-start !important; }
+  .lss-mobile-lab-landscape-panel .mobile-lab-slide.active { display: block !important; }
+}
+</style>
 </head>
 <body>
 <header class="lss-nav-bar">
@@ -4173,121 +4185,47 @@
 </a>
 </div>
 <section class="lab-hero-section">
-
-<div class="lss-landscape-panel lss-lab-landscape-panel">
-<section class="lab-carousel pulse-visual-box" id="labCarousel" aria-label="Lab projects carousel">
-
-
-<article class="lab-slide active">
-  <a class="lab-image-link" href="https://light-speed.studio/beware-my-power-wip.html" aria-label="Open Beware My Power work in progress page">
-    <div class="hero-bg" style="background-image:url('https://light-speed-studios.b-cdn.net/BMPHERO.webp');"></div>
-  </a>
-  <div class="hero-content">
-    <div class="content-inner hero-content-wrapper">
-      <span class="lab-kicker">IN-PRODUCTION</span>
-      <h1 class="hero-title">BEWARE MY POWER</h1>
-    </div>
+  <div class="lss-landscape-panel lss-lab-landscape-panel">
+    <section class="lab-carousel pulse-visual-box" id="labCarousel" aria-label="Lab in-production project">
+      <article class="lab-slide active">
+        <div class="lab-image-link" aria-label="3 Body Problem: The Long Countdown">
+          <div class="hero-bg" style="background-image:url('https://light-speed-studios.b-cdn.net/tlchero.png');"></div>
+        </div>
+        <div class="hero-content">
+          <div class="content-inner hero-content-wrapper">
+            <span class="lab-kicker">IN-PRODUCTION</span>
+            <h1 class="hero-title">3 BODY PROBLEM: THE LONG COUNTDOWN</h1>
+          </div>
+        </div>
+        <div class="lab-meta">
+          <span>JAN 2027</span>
+          <span>FUTURE WORLDS</span>
+        </div>
+      </article>
+    </section>
   </div>
-  <div class="lab-meta">
-    <span>26 NOV 2026</span>
-    <span>AGE OF HEROES</span>
+
+  <div class="lss-landscape-panel lss-mobile-lab-landscape-panel">
+    <section class="mobile-lab-carousel pulse-visual-box" id="mobileLabCarousel" aria-label="3 Body Problem: The Long Countdown">
+      <div class="mobile-lab-track">
+        <article class="mobile-lab-slide active">
+          <img alt="3 Body Problem: The Long Countdown, in production January 2027" src="https://light-speed-studios.b-cdn.net/TLCHEROMOB.png">
+        </article>
+      </div>
+    </section>
   </div>
-</article>
-
-<article class="lab-slide">
-  <div class="lab-image-link" aria-label="Sol One">
-    <div class="hero-bg" style="background-image:url('https://light-speed-studios.b-cdn.net/SOLONELAB.webp');"></div>
-  </div>
-  <div class="hero-content">
-    <div class="content-inner hero-content-wrapper">
-      <span class="lab-kicker">PRE-PRODUCTION</span>
-      <h1 class="hero-title">SOL ONE</h1>
-    </div>
-  </div>
-  <div class="lab-meta">
-    <span>TBA</span>
-    <span>FUTURE WORLDS</span>
-  </div>
-</article>
-
-<button class="lab-nav-arrow lab-prev" type="button" aria-label="Previous Lab project">
-  <svg height="36" viewBox="0 0 24 24" width="36" aria-hidden="true">
-    <path d="M15 18L9 12L15 6" fill="none" stroke="#00AEDE" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
-  </svg>
-</button>
-<button class="lab-nav-arrow lab-next" type="button" aria-label="Next Lab project">
-  <svg height="36" viewBox="0 0 24 24" width="36" aria-hidden="true">
-    <path d="M9 6L15 12L9 18" fill="none" stroke="#00AEDE" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
-  </svg>
-</button>
-
-<div class="lab-indicators" aria-label="Lab project slides">
-  <button class="lab-indicator active" type="button" aria-label="Show Beware My Power"></button>
-  <button class="lab-indicator" type="button" aria-label="Show Sol One"></button>
-</div>
-
-</section>
-</div>
-
-<div class="lss-landscape-panel lss-mobile-lab-landscape-panel">
-<section class="mobile-lab-carousel pulse-visual-box" id="mobileLabCarousel" aria-label="Mobile Lab projects carousel">
-
-<div class="mobile-lab-track">
-  <article class="mobile-lab-slide active">
-    <a href="https://light-speed.studio/beware-my-power-wip.html" aria-label="Open Beware My Power work in progress page">
-      <img alt="Beware My Power" src="https://light-speed-studios.b-cdn.net/BMPMOBHERORAIL.webp">
-    </a>
-  </article>
-
-  <article class="mobile-lab-slide">
-    <img alt="Sol One" src="https://light-speed-studios.b-cdn.net/SOLONEMOB.webp">
-  </article>
-<button class="mobile-lab-arrow mobile-lab-prev" type="button" aria-label="Previous Lab project">
-  <svg height="36" viewBox="0 0 24 24" width="36" aria-hidden="true">
-    <path d="M15 18L9 12L15 6" fill="none" stroke="#00AEDE" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
-  </svg>
-</button>
-<button class="mobile-lab-arrow mobile-lab-next" type="button" aria-label="Next Lab project">
-  <svg height="36" viewBox="0 0 24 24" width="36" aria-hidden="true">
-    <path d="M9 6L15 12L9 18" fill="none" stroke="#00AEDE" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
-  </svg>
-</button>
-
-<div class="mobile-lab-indicators" aria-label="Mobile Lab project slides">
-  <button class="mobile-lab-indicator active" type="button" aria-label="Show Beware My Power"></button>
-  <button class="mobile-lab-indicator" type="button" aria-label="Show Sol One"></button>
-</div>
-
-</section>
-</div>
-
 </section>
 <div class="orbit-heading-row">
   <div class="section-heading orbit-desktop-only">
     <span class="lead">O</span><span class="rest">RBIT</span>
   </div>
-
-  <div class="orbit-year-toggle orbit-mobile-year-toggle" role="group" aria-label="Select Orbit slate year">
-    <button class="orbit-year-button active" type="button" data-orbit-year="2026" aria-pressed="true">2026</button>
-    <button class="orbit-year-button" type="button" data-orbit-year="2027" aria-pressed="false">2027</button>
-  </div>
 </div>
 
 <div class="lss-image-block orbit-image-frame pulse-visual-box lss-landscape-panel orbit-year-switcher" id="orbitYearSwitcher">
-  <div class="orbit-year-toggle" role="group" aria-label="Select Orbit slate year">
-    <button class="orbit-year-button active" type="button" data-orbit-year="2026" aria-pressed="true">2026</button>
-    <button class="orbit-year-button" type="button" data-orbit-year="2027" aria-pressed="false">2027</button>
-  </div>
-
   <div class="orbit-year-stage">
-    <picture class="orbit-year-art active" data-orbit-art="2026">
-      <source media="(max-width: 900px)" srcset="https://light-speed-studios.b-cdn.net/ORBITMOB26.jpg">
-      <img alt="Light Speed Studios 2026 Orbit Slate" src="https://light-speed-studios.b-cdn.net/ORBITNEWWAL.webp">
-    </picture>
-
-    <picture class="orbit-year-art" data-orbit-art="2027" aria-hidden="true">
+    <picture class="orbit-year-art active">
       <source media="(max-width: 900px)" srcset="https://light-speed-studios.b-cdn.net/ORBITMOB27.jpg">
-      <img alt="Light Speed Studios 2027 Orbit Slate" src="https://light-speed-studios.b-cdn.net/ORBITNEW2027.webp">
+      <img alt="Light Speed Studios Orbit slate 2027" src="https://light-speed-studios.b-cdn.net/ORBITNEW2027.webp">
     </picture>
   </div>
 </div>
@@ -4422,39 +4360,6 @@
 
   <script src="js/main.js?v=12"></script>
   <script type="module" src="js/hero-ratings.js"></script>
-<script>
-(function(){
-  function initOrbitYearSwitcher(){
-    const switcher=document.getElementById("orbitYearSwitcher");
-    if(!switcher)return;
-    const buttons=[...document.querySelectorAll(".orbit-year-button")];
-    const artworks=[...switcher.querySelectorAll(".orbit-year-art")];
-
-    function setYear(year){
-      buttons.forEach(button=>{
-        const active=button.dataset.orbitYear===year;
-        button.classList.toggle("active",active);
-        button.setAttribute("aria-pressed",active?"true":"false");
-      });
-      artworks.forEach(art=>{
-        const active=art.dataset.orbitArt===year;
-        art.classList.toggle("active",active);
-        art.setAttribute("aria-hidden",active?"false":"true");
-      });
-    }
-
-    buttons.forEach(button=>button.addEventListener("click",()=>setYear(button.dataset.orbitYear)));
-    setYear("2026");
-  }
-
-  if(document.readyState==="loading"){
-    document.addEventListener("DOMContentLoaded",initOrbitYearSwitcher,{once:true});
-  }else{
-    initOrbitYearSwitcher();
-  }
-})();
-</script>
-
 <script>
 (function () {
   function makeLabCarousel(root, slideSelector, indicatorSelector, prevSelector, nextSelector) {
