@@ -4730,7 +4730,7 @@ padding: 12px 16px !important;
   const audio = document.getElementById('lss-bridge-jingle');
   if (!audio) return;
 
-  audio.volume = 0.6;
+  audio.volume = 0.9;
   let started = false;
   let attempting = false;
 
@@ -4755,8 +4755,13 @@ padding: 12px 16px !important;
 
   document.addEventListener('pointerdown', playJingle, true);
   document.addEventListener('keydown', playJingle, true);
-  if (document.readyState === 'complete') playJingle();
-  else window.addEventListener('load', playJingle, { once: true });
+if (document.readyState === 'complete') {
+  setTimeout(playJingle, 300);
+} else {
+  window.addEventListener('load', () => {
+    setTimeout(playJingle, 300);
+  }, { once: true });
+}
 })();
 </script>
 
