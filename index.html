@@ -4730,7 +4730,9 @@ padding: 12px 16px !important;
   const audio = document.getElementById('lss-bridge-jingle');
   if (!audio) return;
 
-  audio.volume = 1.0;
+  audio.volume = 0.8;
+  const sessionKey = 'lssJinglePlayed';
+  if (sessionStorage.getItem(sessionKey) === 'true') return;
   let started = false;
   let attempting = false;
 
@@ -4745,6 +4747,7 @@ padding: 12px 16px !important;
     try {
       await audio.play();
       started = true;
+      sessionStorage.setItem(sessionKey, 'true');
       removeFallback();
     } catch (error) {
       // Browsers that block autoplay will permit playback after a user gesture.
@@ -4752,7 +4755,6 @@ padding: 12px 16px !important;
       attempting = false;
     }
   }
-
   document.addEventListener('pointerdown', playJingle, true);
   document.addEventListener('keydown', playJingle, true);
 if (document.readyState === 'complete') {
