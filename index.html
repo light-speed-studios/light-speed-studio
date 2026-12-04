@@ -3785,6 +3785,93 @@
   }
 }
 </style>
+
+<style id="lss-lab-single-row-hero-bar">
+/* Match the Bridge Hero's single-row information bar on desktop only. */
+.lss-lab-combined-bar { display: none; }
+@media (min-width: 901px) {
+  .lab-hero-section .lab-carousel .lab-slide > .hero-content,
+  .lab-hero-section .lab-carousel .lab-slide > .lab-meta {
+    display: none !important;
+  }
+  .lab-hero-section .lab-carousel .lab-slide > .lss-lab-combined-bar {
+    position: absolute !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: 151px !important;
+    transform: translateX(-50%) !important;
+    z-index: 65 !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) 155px 200px !important;
+    align-items: center !important;
+    justify-items: stretch !important;
+    gap: 0 !important;
+    width: calc(100% - 100px) !important;
+    max-width: 1320px !important;
+    min-height: 90px !important;
+    padding: 12px 16px !important;
+    box-sizing: border-box !important;
+    background: linear-gradient(105deg, rgba(0,174,222,.09), transparent 70%), rgba(4,14,21,.51) !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: 0 0 32px rgba(0,174,222,.12), inset 0 0 0 1px rgba(0,174,222,.28) !important;
+    backdrop-filter: blur(9px) !important;
+    -webkit-backdrop-filter: blur(9px) !important;
+    pointer-events: none !important;
+  }
+  .lab-hero-section .lab-carousel .lab-slide > .lss-lab-combined-bar::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    opacity: .86;
+    pointer-events: none;
+    background:
+      linear-gradient(#00AEDE,#00AEDE) left top / 32px 2px no-repeat,
+      linear-gradient(#00AEDE,#00AEDE) left top / 2px 32px no-repeat,
+      linear-gradient(#00AEDE,#00AEDE) right top / 32px 2px no-repeat,
+      linear-gradient(#00AEDE,#00AEDE) right top / 2px 32px no-repeat,
+      linear-gradient(#00AEDE,#00AEDE) left bottom / 32px 2px no-repeat,
+      linear-gradient(#00AEDE,#00AEDE) left bottom / 2px 32px no-repeat,
+      linear-gradient(#00AEDE,#00AEDE) right bottom / 32px 2px no-repeat,
+      linear-gradient(#00AEDE,#00AEDE) right bottom / 2px 32px no-repeat;
+  }
+  .lab-hero-section .lss-lab-combined-bar > div {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    min-width: 0;
+    padding: 0 12px;
+    box-sizing: border-box;
+    white-space: nowrap;
+  }
+  .lab-hero-section .lss-lab-combined-bar > div + div::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+    height: 70%;
+    background: rgba(186,199,213,.36);
+  }
+  .lab-hero-section .lss-lab-combined-bar > .lss-lab-bar-title {
+    justify-content: flex-start;
+    color: #00AEDE;
+    font: 800 clamp(17px, 1.65vw, 25px)/1.12 Oxanium,Arial,sans-serif;
+    letter-spacing: .005em;
+    padding-left: 16px !important;
+    text-shadow: 0 2px 7px rgba(0,0,0,.9);
+  }
+  .lab-hero-section .lss-lab-combined-bar > .lss-lab-bar-detail {
+    color: #bac7d5;
+    font: 600 clamp(16px,1.3vw,23px)/1.15 Rajdhani,Arial,sans-serif;
+    letter-spacing: .015em;
+  }
+}
+</style>
 </head>
 <body>
 <header class="lss-nav-bar">
@@ -4253,8 +4340,13 @@
           </div>
         </div>
         <div class="lab-meta">
-          <span>JAN 2027</span>
+          <span>JAN 2026</span>
           <span>FUTURE WORLDS</span>
+        </div>
+        <div class="lss-lab-combined-bar" aria-label="3 Body Problem: The Long Countdown, January 2026, Future Worlds">
+          <div class="lss-lab-bar-title">3 BODY PROBLEM: THE LONG COUNTDOWN</div>
+          <div class="lss-lab-bar-detail">JAN 2026</div>
+          <div class="lss-lab-bar-detail">FUTURE WORLDS</div>
         </div>
       </article>
     </section>
@@ -4264,7 +4356,7 @@
     <section class="mobile-lab-carousel pulse-visual-box" id="mobileLabCarousel" aria-label="3 Body Problem: The Long Countdown">
       <div class="mobile-lab-track">
         <article class="mobile-lab-slide active">
-          <img alt="3 Body Problem: The Long Countdown, in production January 2027" src="https://light-speed-studios.b-cdn.net/TLCHEROMOB.png">
+          <img alt="3 Body Problem: The Long Countdown, in production January 2026" src="https://light-speed-studios.b-cdn.net/TLCHEROMOB.png">
         </article>
       </div>
     </section>
@@ -4625,8 +4717,8 @@
     if (e.target.closest?.('.home-hero-section .indicators')) requestAlign();
   });
   document.addEventListener('click', e => {
-    if (e.target.closest?.('.home-hero-section .indicator')) requestAlign();
-  });
+    if (e.target.closest?.('.home-hero-section .i
+ndicator')) requestAlign();  });
   if (document.readyState !== 'loading') requestAlign();
 })();
 </script>
