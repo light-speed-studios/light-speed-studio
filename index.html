@@ -2011,9 +2011,9 @@
   color: #00AEDE !important;
   text-align: center !important;
   text-shadow:
-    0 2px 4px rgba(0,0,0,.95),
-    0 0 8px rgba(0,0,0,.85),
-    0 0 14px rgba(0,0,0,.65) !important;
+    0 3px 5px rgba(0,0,0,.98),
+    0 0 10px rgba(0,0,0,.95),
+    0 0 18px rgba(0,0,0,.85) !important;
 }
 
 .lab-carousel .hero-title {
@@ -2026,6 +2026,10 @@
   text-align: center !important;
   font-size: 42px !important;
   line-height: 1.05 !important;
+  text-shadow:
+    0 4px 7px rgba(0,0,0,.98),
+    0 0 14px rgba(0,0,0,.95),
+    0 0 26px rgba(0,0,0,.82) !important;
 }
 
 .lab-nav-arrow,
@@ -3731,6 +3735,56 @@
   .lss-mobile-lab-landscape-panel .mobile-lab-slide.active { display: block !important; }
 }
 </style>
+
+<style id="lss-lab-match-hero-text-layout">
+/* Desktop Lab title cluster matches the Hero rail's centered text stack. */
+@media (min-width: 901px) {
+  .lab-hero-section .lab-carousel .lab-slide > .hero-content {
+    left: 50% !important;
+    right: auto !important;
+    bottom: 78px !important;
+    width: calc(100% - 180px) !important;
+    max-width: 1180px !important;
+    transform: translateX(-50%) !important;
+    text-align: center !important;
+  }
+
+  .lab-hero-section .lab-carousel .hero-content .content-inner {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    transform: none !important;
+    text-align: center !important;
+  }
+
+  .lab-hero-section .lab-carousel .lab-kicker {
+    display: block !important;
+    margin: 0 0 1px !important;
+    font-family: Oxanium, sans-serif !important;
+    font-size: 20px !important;
+    font-weight: 800 !important;
+    letter-spacing: .10em !important;
+    line-height: normal !important;
+    text-align: center !important;
+  }
+
+  .lab-hero-section .lab-carousel .hero-title {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    font-family: Oxanium, sans-serif !important;
+    font-size: 42px !important;
+    font-weight: 800 !important;
+    letter-spacing: .01em !important;
+    line-height: .95 !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+}
+</style>
 </head>
 <body>
 <header class="lss-nav-bar">
@@ -4190,7 +4244,7 @@
     <section class="lab-carousel pulse-visual-box" id="labCarousel" aria-label="Lab in-production project">
       <article class="lab-slide active">
         <div class="lab-image-link" aria-label="3 Body Problem: The Long Countdown">
-          <div class="hero-bg" style="background-image:url('https://light-speed-studios.b-cdn.net/tlchero.webp');"></div>
+          <div class="hero-bg" style="background-image:url('https://light-speed-studios.b-cdn.net/tlchero.png');"></div>
         </div>
         <div class="hero-content">
           <div class="content-inner hero-content-wrapper">
